@@ -1,5 +1,21 @@
-## Iterated Local Search for Traveling Salesman Problem (TSP) with Parallel Execution
+<div align="center">
 
+# Iterated Local Search for the TSP
+
+### Nearest neighbour, 2-opt and perturbation, run in parallel, with a model that predicts the outcome
+
+**Iterated local search for the travelling salesman problem on TSPLIB instances (berlin52, st70, rat99, kroA100, lin105), sequential and multi-threaded, plus regression models that predict a run's tour cost from its starting city and running time (random forest R² 0.996).**
+
+[![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![TSPLIB](https://img.shields.io/badge/TSPLIB-benchmarks-1F6FEB?style=for-the-badge)](#)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](#)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-1F6FEB?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDRoMTF2MmgtMTF6TTQgOWgxNnYyaC0xNnpNNCAxNGgxNnYyaC0xNnpNNCAxOWgxMXYyaC0xMXoiLz48L3N2Zz4=&logoColor=white)](https://deepwiki.com/Keerthivasan-Venkitajalam/ils_on_tsp_and_added_ML)
+
+[Problem Overview](#problem-overview) • [Key Features](#key-features) • [How It Works](#how-it-works) • [Requirements](#requirements) • [Usage](#usage) • [Example](#example)
+
+</div>
+
+---
 This repository contains a Python implementation of the **Iterated Local Search (ILS)** algorithm to solve the **Traveling Salesman Problem (TSP)**. The project aims to optimize the TSP route by combining local search techniques with perturbation strategies, while leveraging parallel execution to significantly improve the efficiency of the solution process. This implementation is particularly useful for solving large TSP instances within a reasonable amount of time.
 
 ### Problem Overview: 
